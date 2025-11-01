@@ -1,0 +1,10 @@
+# Instagram Reels Transcription Pipeline - Dependencies
+
+# Apify client for Instagram scraping
+apify-client>=1.7.0
+
+# HTTP requests library
+requests>=2.31.0
+
+# Environment variable management (optional but recommended)
+python-dotenv>=1.0.0
